@@ -1,17 +1,20 @@
-# 原点学
+# 文明成立假说：原点学
 
-《文明成立假说：原点学》公开仓库。
+郭康 著
 
 本仓库用于存放《文明成立假说：原点学》正式公开版本、历史版本文件，以及相关说明与后续修订记录。
+
+## V5.0 正式公开定稿
+
+2026 年 3 月 30 日定稿并发布。两种文件名指向同一份 446 页的中文原文。
+
+**[阅读《文明成立假说：原点学》V5.0（中文 PDF）](./《文明成立假说：原点学》-V5-正式公开定稿版.pdf)** · [同一 PDF 的英文文件名](./Origin%20Theory%20-%20V5.0%20-%20Final%20Public%20Edition.pdf)
+
+The book is in Chinese. Its English title is *Origin Theory — A Structural Hypothesis on the Minimal Conditions of Civilization*. Both V5.0 filenames open the same text.
 
 ## 2026年12月7日｜原点学常见误区解答
 
 [《原点学常见误区解答》](./原点学常见误区解答_2026-12-07.md) · [PDF 原件](./原点学常见误区解答_2026-12-07.pdf) — 作者：郭康。当下时间对常见问题的解答，不作为永久有效的标准答案。
-
-## 当前版本
-
-- 《文明成立假说：原点学》V5.0（正式公开定稿版，2026）
-- Origin Theory - V5.0 - Final Public Edition（2026）
 
 ## 仓库内容
 
@@ -22,13 +25,13 @@
 
 ## 简介
 
-起源理论，旨在讨论文明成立所需的最低结构条件。
+本书讨论文明成立所需的最低结构条件。
 
 《文明成立假说：原点学》尝试以“原点”为核心，讨论边界、判断、校正、稳定、分化、竞争、升级、循环，以及个体与整体之间的结构关系。
 
 ## 引用
 
-引用本仓库内容时，请注明作者、作品名与版本信息。
+引用本仓库内容时，请注明作者、作品名与实际使用的版本。V5.0 的作者、定稿日期和原件链接见[引用元数据（CITATION.cff）](./CITATION.cff)。
 
 示例：
 
@@ -43,6 +46,10 @@
 本仓库所收录之公开文本，均以作者公开发布版本为准。  
 未经作者许可，不得进行商业出版或商业发行。  
 允许转载、讨论与引用，但需注明作者与原始来源。
+
+## 相关入口
+
+[原点学公开文本总库](https://github.com/YuanDianXue/yuandianxue-originology) · [各阶段文本目录](https://yuandianxue.github.io/foundations/) · [原点学在 AI 领域的三分钟测试](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/experiments/three-minute-test/README.md)
 
 ## 作者
 

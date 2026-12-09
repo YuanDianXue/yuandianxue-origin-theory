@@ -1,15 +1,26 @@
 cff-version: 1.2.0
-title: "Origin Point Theory: A Structural Hypothesis on the Origin and Stability of Civilizations"
-message: "If you use this work, please cite it as below."
-type: article
+message: "请注明郭康、书名及实际使用的版本。此条目对应 V5.0。"
+title: "文明成立假说：原点学"
 authors:
-  - family-names: Kang
-    given-names: Guo
+  - family-names: Guo
+    given-names: Kang
     orcid: "https://orcid.org/0009-0000-0281-169X"
-version: 1.0
-date-released: 2026-03-08
-repository-code: "https://github.com/miao1xing/origin-theory"
-url: "https://github.com/miao1xing/origin-theory"
+version: "5.0"
+date-released: "2026-03-30"
+url: "https://github.com/YuanDianXue/yuandianxue-origin-theory"
+preferred-citation:
+  type: book
+  title: "文明成立假说：原点学"
+  authors:
+    - family-names: Guo
+      given-names: Kang
+      orcid: "https://orcid.org/0009-0000-0281-169X"
+  version: "5.0"
+  year: 2026
+  date-published: "2026-03-30"
+  languages:
+    - zh
+  url: "https://github.com/YuanDianXue/yuandianxue-origin-theory/blob/d31efa508dd9512c222e2fdee9cce3da8fde0839/%E3%80%8A%E6%96%87%E6%98%8E%E6%88%90%E7%AB%8B%E5%81%87%E8%AF%B4%EF%BC%9A%E5%8E%9F%E7%82%B9%E5%AD%A6%E3%80%8B-V5-%E6%AD%A3%E5%BC%8F%E5%85%AC%E5%BC%80%E5%AE%9A%E7%A8%BF%E7%89%88.pdf"
 keywords:
   - civilization theory
   - origin point
